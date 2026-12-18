@@ -1,0 +1,1 @@
+Hi, My Name is Yang Ho Fung (Garrison), I have knowledge about python Data Developer. I build my own project start from the beginning and work on complex code into database make sure it is running up and smoothly. 
